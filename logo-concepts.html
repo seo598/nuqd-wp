@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuqd — Logo Concepts</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" />
+  <style>
+    :root { --bg:#060a13; --surface:rgba(148,178,255,.045); --border:rgba(148,178,255,.12); --border-2:rgba(148,178,255,.25);
+      --text:#f2f5fb; --muted:#9fabc4; --brand:#2563ff; --hi:#5b9dff; --green:#35d49a; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--text); line-height:1.6; padding:3rem clamp(1.2rem,4vw,3rem); }
+    h1,h2,h3 { font-family:'Space Grotesk',sans-serif; letter-spacing:-.03em; }
+    .wrap { max-width:1100px; margin:0 auto; }
+    header p { color:var(--muted); max-width:44rem; margin-top:.6rem; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.2rem; margin:2.5rem 0; }
+    .card { border:1px solid var(--border); background:var(--surface); border-radius:20px; padding:1.8rem; }
+    .card.winner { border-color:rgba(53,212,154,.5); position:relative; }
+    .card.winner::after { content:'WINNER · 31/40'; position:absolute; top:1.1rem; right:1.1rem; font-size:.68rem; font-weight:800; letter-spacing:.08em; color:var(--green); border:1px solid rgba(53,212,154,.4); background:rgba(53,212,154,.1); padding:.25rem .55rem; border-radius:100px; }
+    .marks { display:flex; align-items:flex-end; gap:1rem; margin-bottom:1.3rem; }
+    .marks svg { border-radius:22%; }
+    .m96 { width:96px; height:96px; } .m48 { width:48px; height:48px; } .m24 { width:24px; height:24px; } .m16 { width:16px; height:16px; }
+    .card h3 { font-size:1.3rem; margin-bottom:.2rem; }
+    .score { font-size:.8rem; color:var(--hi); font-weight:700; margin-bottom:.7rem; }
+    .card p { color:var(--muted); font-size:.88rem; }
+    .final { border:1px solid var(--border-2); border-radius:24px; padding:2.4rem; background:linear-gradient(150deg, rgba(37,99,255,.12), transparent 60%), var(--surface); display:grid; grid-template-columns:auto 1fr; gap:2rem; align-items:center; }
+    .final svg { width:140px; height:140px; border-radius:22%; }
+    .final h2 { margin-bottom:.5rem; }
+    .final p { color:var(--muted); font-size:.95rem; }
+    .lockup { display:flex; align-items:center; gap:1rem; margin-top:1.4rem; }
+    .lockup svg { width:52px; height:52px; }
+    .lockup b { font-family:'Space Grotesk',sans-serif; font-size:2.2rem; letter-spacing:-.03em; }
+    a.back { color:var(--hi); font-weight:600; font-size:.92rem; }
+    @media (max-width:900px){ .grid{grid-template-columns:1fr} .final{grid-template-columns:1fr} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="back" href="index.html">← Back to site</a>
+      <h1 style="margin-top:1rem">Nuqd logo — three directions, one winner</h1>
+      <p>Three marks were designed and independently judged on meaning, distinctiveness, scalability and execution — each rooted in the Gulf, each built to out-mean crypto.com's lion.</p>
+    </header>
+
+    <div class="grid">
+      <div class="card winner">
+        <div class="marks">
+          <svg class="m96" viewBox="0 0 48 48"><defs><linearGradient id="noon-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C1730"/><stop offset="1" stop-color="#070D1B"/></linearGradient><linearGradient id="noon-bowl" gradientUnits="userSpaceOnUse" x1="12" y1="34" x2="36" y2="14"><stop offset="0" stop-color="#2563FF"/><stop offset="1" stop-color="#5B9DFF"/></linearGradient><linearGradient id="noon-coin" gradientUnits="userSpaceOnUse" x1="23.9" y1="8.2" x2="23.9" y2="16.6"><stop offset="0" stop-color="#5B9DFF"/><stop offset="1" stop-color="#2563FF"/></linearGradient></defs><rect width="48" height="48" rx="10.8" fill="url(#noon-bg)"/><path d="M 12.05 21.87 A 13 13 0 1 0 35.65 15.54" fill="none" stroke="url(#noon-bowl)" stroke-width="5" stroke-linecap="round"/><circle cx="23.9" cy="11.8" r="5" fill="#7CC4FF"/><circle cx="23.9" cy="12.4" r="4.2" fill="url(#noon-coin)"/></svg>
+        </div>
+        <h3>Noon — ن</h3>
+        <div class="score">Meaning 9 · Distinctiveness 7 · Scalability 8 · Execution 7</div>
+        <p>The Arabic letter ن — the first letter of نقود, "money." A vault-bowl holding a rising coin, with the right tip lifting like a growth curve. The mark <em>is</em> the product's name in its own alphabet — meaning no lion can match.</p>
+      </div>
+
+      <div class="card">
+        <div class="marks">
+          <svg class="m96" viewBox="0 0 48 48"><defs><linearGradient id="falconBgGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D1830"/><stop offset="1" stop-color="#070D1B"/></linearGradient><linearGradient id="falconHeadGrad" x1="0.85" y1="0.05" x2="0.15" y2="0.95"><stop offset="0" stop-color="#5B9DFF"/><stop offset="1" stop-color="#2563FF"/></linearGradient></defs><rect width="48" height="48" rx="10.8" fill="url(#falconBgGrad)"/><path d="M12.6 32.4 C10.7 27.5 10.2 22 11.4 17.2 C12.9 12.2 17.3 9.6 22.3 9.6 C25.4 9.6 28.2 10 30.4 11 C35 12 38.6 15 39.2 18.4 C39.5 21 38.5 23.2 36.6 24.8 C36.2 22.6 34.3 20.8 31.2 20 C30.5 22.2 30.2 24.3 30.1 26.5 C30.3 29.8 31.1 32.8 32.8 35.6 A30 30 0 0 0 12.6 32.4 Z" fill="url(#falconHeadGrad)"/><circle cx="27.4" cy="15.3" r="2.9" fill="#081226"/><path d="M35 40.4 A33 33 0 0 0 11.5 35.6" fill="none" stroke="#5B9DFF" stroke-width="2.6" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Falcon</h3>
+        <div class="score">Meaning 7 · Distinctiveness 6 · Scalability 6 · Execution 7 — 26/40</div>
+        <p>The Gulf's own raptor rising over a coin-rim horizon. Strong rhetoric, but the judge ruled it "a better lion" — still playing crypto.com's totem game, and the least ownable symbol in a region where the falcon is on three national emblems.</p>
+      </div>
+
+      <div class="card">
+        <div class="marks">
+          <svg class="m96" viewBox="0 0 48 48"><defs><linearGradient id="pearlBgGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C1730"/><stop offset="1" stop-color="#070D1B"/></linearGradient><linearGradient id="pearlShellGrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2563FF"/><stop offset="1" stop-color="#5B9DFF"/></linearGradient><radialGradient id="pearlBodyGrad" cx="0.35" cy="0.3" r="1"><stop offset="0" stop-color="#7CC4FF"/><stop offset="1" stop-color="#2563FF"/></radialGradient></defs><rect x="0" y="0" width="48" height="48" rx="12" fill="url(#pearlBgGrad)"/><path d="M 36.12 19 A 14 14 0 1 1 11.88 19" fill="none" stroke="url(#pearlShellGrad)" stroke-width="5" stroke-linecap="round"/><circle cx="24" cy="14.5" r="6.5" fill="url(#pearlBodyGrad)"/></svg>
+        </div>
+        <h3>Pearl</h3>
+        <div class="score">Meaning 7 · Distinctiveness 5 · Scalability 9 · Execution 7 — 28/40</div>
+        <p>The Gulf's original store of value — a pearl rising from an open shell. Beautiful story, bulletproof at tiny sizes, but the judge found the form too generic without the caption: "the noon minus the noon."</p>
+      </div>
+    </div>
+
+    <div class="final">
+      <svg viewBox="0 0 48 48" role="img" aria-label="Nuqd final mark"><defs><linearGradient id="fwBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C1730"/><stop offset="1" stop-color="#070D1B"/></linearGradient><linearGradient id="fwBowl" gradientUnits="userSpaceOnUse" x1="11" y1="34" x2="35" y2="14"><stop offset="0" stop-color="#2563FF"/><stop offset="1" stop-color="#5B9DFF"/></linearGradient><radialGradient id="fwCoin" cx="0.5" cy="0.35" r="0.8"><stop offset="0" stop-color="#7CC4FF"/><stop offset="0.45" stop-color="#5B9DFF"/><stop offset="1" stop-color="#2563FF"/></radialGradient></defs><rect width="48" height="48" rx="10.8" fill="url(#fwBg)"/><path d="M 11.05 21.87 A 13 13 0 1 0 34.65 15.54" fill="none" stroke="url(#fwBowl)" stroke-width="5.5" stroke-linecap="round"/><circle cx="22.85" cy="11.8" r="5" fill="url(#fwCoin)"/></svg>
+      <div>
+        <h2>The final mark — refined ن</h2>
+        <p>The judge re-engineered the winning glyph: recentered the arc dead-symmetric in the tile, rebuilt the coin as a single rim-lit sun (no fringe pixels at favicon size), thickened the stroke for a solid 16px render, and tracked the gradient so light peaks exactly on the rising tip. One glyph, three readings: <b>the letter ن of نقود · a vault holding value · a market curving upward with the NUQD coin rising over it.</b></p>
+        <div class="lockup">
+          <svg viewBox="0 0 48 48"><defs><linearGradient id="lkBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C1730"/><stop offset="1" stop-color="#070D1B"/></linearGradient><linearGradient id="lkBowl" gradientUnits="userSpaceOnUse" x1="11" y1="34" x2="35" y2="14"><stop offset="0" stop-color="#2563FF"/><stop offset="1" stop-color="#5B9DFF"/></linearGradient><radialGradient id="lkCoin" cx="0.5" cy="0.35" r="0.8"><stop offset="0" stop-color="#7CC4FF"/><stop offset="0.45" stop-color="#5B9DFF"/><stop offset="1" stop-color="#2563FF"/></radialGradient></defs><rect width="48" height="48" rx="10.8" fill="url(#lkBg)"/><path d="M 11.05 21.87 A 13 13 0 1 0 34.65 15.54" fill="none" stroke="url(#lkBowl)" stroke-width="5.5" stroke-linecap="round"/><circle cx="22.85" cy="11.8" r="5" fill="url(#lkCoin)"/></svg>
+          <b>Nuqd</b>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
