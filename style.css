@@ -1,0 +1,17 @@
+/*
+Theme Name: Nuqd — GCC Crypto Platform
+Theme URI: https://github.com/seo598/nuqd-wp
+Author: Nuqd
+Author URI: https://github.com/seo598
+Description: Nuqd: the GCC's everything-money marketing site — crypto, tokenized stocks, real estate and the NUQD coin. A one-page classic WordPress theme.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: nuqd-wp
+Tags: one-page, custom-colors, dark-mode, crypto, landing-page
+*/
+
+/* Theme header only. Real styles live in assets/css/styles.css (enqueued in functions.php). */
